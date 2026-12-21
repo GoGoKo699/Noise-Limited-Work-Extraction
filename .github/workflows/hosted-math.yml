@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '4dba3f092cd52ddf4c4a9490621be36fcf0fded8'
+      CAPTURE_REVISION: '2ffdaa920a3fa3b9146541cee0f7edaf956d4383'
       PROOF_PAGE: 'science/robust-rank-sorter.md'
     steps:
       - name: Check out validation helper source
