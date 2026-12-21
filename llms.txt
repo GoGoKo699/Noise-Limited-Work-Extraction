@@ -1,0 +1,15 @@
+# Noise-Limited Work Extraction
+
+> A matching size–depth–noise scaling law for net mean work extracted by local unitary layers from a single pure ground spin in a maximally mixed equal-gap cubic lattice, with depolarization after every layer.
+
+- [Overview](README.md): central law, constructive mechanism, Clifford separation and scope.
+- [Science index](science/README.md): connected reading route.
+- [Model](science/model.md): definitions, exact theorem quantifiers, fixed spatial dimension and interleaved noise, work/heat separation.
+- [Converse](science/converse.md): all-unitary upper bound, Pauli/Clifford obstruction.
+- [Construction](science/robust-rank-sorter.md): conditional mean ranks, noise-stable monotone codes, geometric routing, elementary implementation and matching lower bound.
+- [Related work](references/RELATED_WORK.md): inherited rank sorter and matched-model comparisons.
+- [Learning guide](learning/README.md): verified educational anchor and bridge to the project.
+- [Thirty milestones](learning/MILESTONES.md): dependency-ordered study map.
+- [Verification](verification/README.md): commands, tested fixtures and limits.
+
+The scaling law is a joint asymptotic statement for fixed dimension, not exact finite optimum. Count all native layers (including routing and synthesis), include negative gate contributions and exclude the bath's heat. No extra initially pure qubits, measurements, resets, controller efficiency claims, explicit deterministic work battery or finite-temperature divergence.
