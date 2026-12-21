@@ -87,7 +87,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Canonical sources.** [model](../science/model.md); [converse](../science/converse.md); [Watrous, Chapter 4, unital channels and the Weyl/Pauli basis](https://cs.uwaterloo.ca/~watrous/TQI/TQI.4.pdf).
 
-### M07 Normalized Hilbert–Schmidt geometry
+### M07 Normalized Hilbert-Schmidt geometry
 
 **Central question.** Why does a dimension-independent inner product matter?
 
