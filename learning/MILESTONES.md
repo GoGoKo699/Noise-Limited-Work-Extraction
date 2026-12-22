@@ -1,8 +1,8 @@
-# Project understanding map: 30 milestones
+# Noise-limited work in 30 milestones
 
-This project-defined map follows the scientific story from a single purity defect to its attainable mean work under continuously noisy local control. It consists of exactly **12 background/preliminaries** and **18 narrative/innovation** milestones. The first phase builds the state, work, geometric and operator-function language. The second phase establishes the converse, the robust constructive mechanism and the resulting joint resource law.
+This project-defined map follows the scientific story from a single purity defect to its attainable mean work under continuously noisy local control. It consists of exactly **12 background/preliminaries** and **18 narrative/innovation** milestones. The first phase builds the state, work, geometric and operator-function language. The second develops the localized-seed work law and then uses global parity to ask how much of the noiseless work survives transport on a line.
 
-The single educational anchor is John Watrous's *The Theory of Quantum Information*. The [Watrous bridge](WATROUS_BRIDGE.md) gives focused source pointers, notation and the missing steps from those foundations to this result. The canonical scientific pages give exact statements and proofs.
+The single educational anchor is John Watrous's *Understanding Quantum Information and Computation*. The [Watrous bridge](WATROUS_BRIDGE.md) gives focused source pointers, notation and the missing steps from those foundations to this result. The canonical scientific pages give exact statements and proofs.
 
 | Phase | Milestones | Role in the scientific story |
 |---|---|---|
@@ -11,9 +11,9 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 | Narrative/innovation | M13–M16 | Universal converse and the exact Clifford comparison |
 | Narrative/innovation | M17–M21 | Rank compression, stability and the bounded-influence mechanism |
 | Narrative/innovation | M22–M27 | Physical implementation, cumulative gate work and the matching law |
-| Narrative/innovation | M28–M30 | Scope, attribution, finite verification and synthesis |
+| Narrative/innovation | M28–M30 | Global parity, branching and the sharp work fraction |
 
-## Phase I: background/preliminaries
+## Phase I — background and preliminaries
 
 ### M01 Spin energy and polarization
 
@@ -25,19 +25,19 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** Distinguish a polarization observable from a pure-state projector. This establishes the quantity that work extraction must increase.
 
-**Canonical sources.** [model](../science/model.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [model](../science/model.md) and [Watrous, §14.1](https://jhwatrous.github.io/UQIC.pdf#page=407).
 
 ### M02 The localized purity resource
 
 **Central question.** What is supplied, and what is not supplied?
 
-**Understanding target.** Describe the input (one ground-state pure spin and all others maximally mixed), its tensor-product density operator, and its initial total polarization of one.
+**Understanding target.** Write the density matrix for a ground-state seed surrounded by maximally mixed spins. Compare its initial polarization of one with the zero polarization of a full parity input.
 
 **Prerequisites and story role.** [M01](#m01-spin-energy-and-polarization).
 
-**Conceptual connection.** Explain why the global density operator has half its eigenvalues zero and why the other half are equal. There is no further pure workspace hidden in the background.
+**Conceptual connection.** Both states have half their eigenvalues zero and the remaining half equal. Tracing out one spin removes the parity bias. There is no further pure workspace hidden in the background.
 
-**Canonical sources.** [model](../science/model.md); [Watrous, Chapter 2, states and channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
+**Canonical sources.** [Model](../science/model.md), [parity input](../science/parity-work.md) and [Watrous, §9.4](https://jhwatrous.github.io/UQIC.pdf#page=281).
 
 ### M03 Gate work versus bath heat
 
@@ -47,21 +47,21 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Prerequisites and story role.** [M01](#m01-spin-energy-and-polarization), [M02](#m02-the-localized-purity-resource).
 
-**Conceptual connection.** A lower final energy does not determine total gate work in this setting; the bath contribution must not be silently counted.
+**Conceptual connection.** To determine gate work from the endpoint energy change, subtract the contribution of the bath.
 
-**Canonical sources.** [model](../science/model.md); [converse](../science/converse.md); [Watrous, Chapter 2, states and channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
+**Canonical sources.** [model](../science/model.md), [converse](../science/converse.md) and [Watrous, §10.1](https://jhwatrous.github.io/UQIC.pdf#page=294).
 
 ### M04 Geometry and disjoint gate layers
 
 **Central question.** What restricts the spread of the seed?
 
-**Understanding target.** Understand the fixed-dimensional cubic lattice, disjoint one-/two-site gates, nearest-neighbor restriction and total layer budget; a spin can interact with at most one other spin in a layer.
+**Understanding target.** Describe the cubic lattice, disjoint gates, nearest-neighbor restriction and layer budget. A spin can interact with at most one other spin in a layer.
 
 **Prerequisites and story role.** [M02](#m02-the-localized-purity-resource), [M03](#m03-gate-work-versus-bath-heat).
 
-**Conceptual connection.** Connect layer count to causal distance rather than to the number of gates or the number of spins; count routing and synthesis layers.
+**Conceptual connection.** Relate each layer to the distance a signal can travel. Include routing and synthesis layers.
 
-**Canonical sources.** [model](../science/model.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [model](../science/model.md) and [Watrous, §3.1](https://jhwatrous.github.io/UQIC.pdf#page=69).
 
 ### M05 Independent depolarizing channels
 
@@ -71,9 +71,9 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Prerequisites and story role.** [M02](#m02-the-localized-purity-resource), [M04](#m04-geometry-and-disjoint-gate-layers).
 
-**Conceptual connection.** The map is unital and erases polarization without introducing a new purity resource. Replacement probability p is not an error amplitude or an abstract runtime parameter.
+**Conceptual connection.** The map is unital and erases polarization without introducing a new purity resource. Uniformly averaging the four Pauli conjugations realizes complete replacement. Mixing that average with the identity gives the prescribed replacement probability.
 
-**Canonical sources.** [model](../science/model.md); [Watrous, Chapter 2, states and channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
+**Canonical sources.** [model](../science/model.md) and [Watrous, §§10.1–10.2](https://jhwatrous.github.io/UQIC.pdf#page=294).
 
 ### M06 Pauli products as operator coordinates
 
@@ -85,19 +85,19 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** A polarized one-spin term and a many-spin correlation are different Pauli coordinates, although both contribute to the global operator deviation.
 
-**Canonical sources.** [model](../science/model.md); [converse](../science/converse.md); [Watrous, Chapter 4, unital channels and the Weyl/Pauli basis](https://cs.uwaterloo.ca/~watrous/TQI/TQI.4.pdf).
+**Canonical sources.** [model](../science/model.md), [converse](../science/converse.md) and [Watrous, §14.1](https://jhwatrous.github.io/UQIC.pdf#page=407).
 
 ### M07 Normalized Hilbert-Schmidt geometry
 
 **Central question.** Why does a dimension-independent inner product matter?
 
-**Understanding target.** Use the normalized trace inner product and norm to make every Pauli string unit length. Connect the coefficient sum of squares to operator norm preservation under unitary conjugation.
+**Understanding target.** Use the normalized trace inner product and norm to make every Pauli string unit length. Connect the coefficient sum of squares to Hilbert–Schmidt norm preservation under unitary conjugation.
 
 **Prerequisites and story role.** [M06](#m06-pauli-products-as-operator-coordinates).
 
-**Conceptual connection.** The initial deviation has exactly one unit-norm Pauli coefficient; spreading it cannot inflate its norm under a unitary. Do not substitute trace distance or the spectral norm.
+**Conceptual connection.** The initial deviation has exactly one unit-norm Pauli coefficient. Spreading it cannot inflate its norm under a unitary. Do not substitute trace distance or the spectral norm.
 
-**Canonical sources.** [converse](../science/converse.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [converse](../science/converse.md) and [Watrous, §14.1](https://jhwatrous.github.io/UQIC.pdf#page=407).
 
 ### M08 The noise multiplier
 
@@ -107,9 +107,9 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Prerequisites and story role.** [M05](#m05-independent-depolarizing-channels), [M06](#m06-pauli-products-as-operator-coordinates), [M07](#m07-normalized-hilbert-schmidt-geometry).
 
-**Conceptual connection.** Identity is unaffected, but the resource is a traceless deviation; this separates a fixed mixed baseline from the part that carries usable purity.
+**Conceptual connection.** Identity is unaffected, but the resource is a traceless deviation. This separates a fixed mixed baseline from the part that carries usable purity.
 
-**Canonical sources.** [converse](../science/converse.md); [Watrous, Chapter 4, unital channels and the Weyl/Pauli basis](https://cs.uwaterloo.ca/~watrous/TQI/TQI.4.pdf).
+**Canonical sources.** [converse](../science/converse.md) and [Watrous, §10.2](https://jhwatrous.github.io/UQIC.pdf#page=312).
 
 ### M09 Adjoint order and observable evolution
 
@@ -121,7 +121,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** The adjoint of gates-then-noise is noise-then-adjoint-gates, not a freely rearrangeable sequence. This is the foundation for the later noisy construction.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md) and [Watrous, §10.1](https://jhwatrous.github.io/UQIC.pdf#page=294).
 
 ### M10 Diagonal operators under uniform labels
 
@@ -133,7 +133,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** The counting measure is a mathematical inner product, not the physical input state. Its squared deviations and Fourier coefficients will control the circuit.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md) and [Watrous, Chapter 9](https://jhwatrous.github.io/UQIC.pdf#page=261).
 
 ### M11 Conditional means and reversible labels
 
@@ -143,23 +143,23 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Prerequisites and story role.** [M09](#m09-adjoint-order-and-observable-evolution), [M10](#m10-diagonal-operators-under-uniform-labels).
 
-**Conceptual connection.** Separate kept code bits from junk bits; a dropped term in an observable analysis is not a reset or a physical discard of a battery qubit.
+**Conceptual connection.** Identify the retired bits. Explain why the observable calculation can average them out while the circuit keeps them on the battery.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 2, states and channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md) and [Watrous, §9.4](https://jhwatrous.github.io/UQIC.pdf#page=281).
 
 ### M12 The complete noisy control question
 
 **Central question.** What are the exact input, operations, objective and resources in the optimization?
 
-**Understanding target.** Combine the localized-purity input, every-layer depolarization, depth cap, spatial locality, no-extra-qubit restriction and cumulative net mean gate work into one operational model.
+**Understanding target.** Combine the localized-purity input, every-layer depolarization, depth cap, spatial locality, no-extra-qubit restriction and cumulative net mean gate work into one operational model. Identify the different initial deviation and the fixed noise and depth scaling used for parity on a line.
 
 **Prerequisites and story role.** [M01](#m01-spin-energy-and-polarization)–[M11](#m11-conditional-means-and-reversible-labels).
 
 **Conceptual connection.** Separate finite-size, finite-time and finite-noise limits. State what would invalidate the theorem, such as hidden clean qubits, adaptive resets or switching to final-energy accounting.
 
-**Canonical sources.** [model](../science/model.md); [Watrous, Chapter 2, states and channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
+**Canonical sources.** [Model](../science/model.md), [parity setting](../science/parity-work.md) and [Watrous, §10.1](https://jhwatrous.github.io/UQIC.pdf#page=294).
 
-## Phase II: narrative/innovation
+## Phase II — narrative and innovation
 
 ### M13 Exact cumulative-work identity
 
@@ -169,9 +169,9 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Prerequisites and story role.** [M03](#m03-gate-work-versus-bath-heat), [M05](#m05-independent-depolarizing-channels), [M12](#m12-the-complete-noisy-control-question).
 
-**Conceptual connection.** Explain why the time integral of post-noise polarization is the correction to the endpoint energy; no term may be interpreted as free work from the bath.
+**Conceptual connection.** The sum of pre-noise polarizations weighted by the replacement probability removes the bath contribution for either input.
 
-**Canonical sources.** [converse](../science/converse.md); [Watrous, Chapter 2, states and channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
+**Canonical sources.** [converse](../science/converse.md).
 
 ### M14 The causal-volume bound
 
@@ -183,7 +183,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** Combine the geometry and norm contraction to see why the maximum polarization is at most a square-root volume times an exponential decay.
 
-**Canonical sources.** [converse](../science/converse.md); [Watrous, Chapter 4, unital channels and the Weyl/Pauli basis](https://cs.uwaterloo.ca/~watrous/TQI/TQI.4.pdf).
+**Canonical sources.** [converse](../science/converse.md).
 
 ### M15 Three competing work ceilings
 
@@ -195,7 +195,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** The bound concerns all permitted unitaries and arbitrary stopping depth within the budget. Explain why the exponent is D/2 in the length scale.
 
-**Canonical sources.** [converse](../science/converse.md); [Watrous, Chapter 4, unital channels and the Weyl/Pauli basis](https://cs.uwaterloo.ca/~watrous/TQI/TQI.4.pdf).
+**Canonical sources.** [converse](../science/converse.md).
 
 ### M16 Clifford rigidity
 
@@ -205,9 +205,9 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Prerequisites and story role.** [M06](#m06-pauli-products-as-operator-coordinates)–[M08](#m08-the-noise-multiplier), [M13](#m13-exact-cumulative-work-identity).
 
-**Conceptual connection.** Turn that tighter envelope into nonpositive cumulative work, even when individual gates can transfer energy. The zero-length protocol attains zero.
+**Conceptual connection.** Turn that tighter envelope into nonpositive cumulative work, even when individual gates can transfer energy. The zero-length protocol attains zero for the local seed. Gathering parity starts from a different initial polarization.
 
-**Canonical sources.** [converse](../science/converse.md); [Watrous, Chapter 4, unital channels and the Weyl/Pauli basis](https://cs.uwaterloo.ca/~watrous/TQI/TQI.4.pdf).
+**Canonical sources.** [converse](../science/converse.md) and [Watrous, §14.3](https://jhwatrous.github.io/UQIC.pdf#page=428).
 
 ### M17 Noiseless spectral rearrangement
 
@@ -219,19 +219,19 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** A global sorting construction suggests square-root work on a large volume, but implementation locality and interleaved noise have not yet been paid.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md).
 
 ### M18 A tree of conditional-mean rank codes
 
 **Central question.** How is global magnetization compressed into an ordered root bit?
 
-**Understanding target.** Describe the dyadic blocks, equal-weight child sums and reversible sorting by conditional mean, retaining leading rank bits while keeping junk in the supplied battery.
+**Understanding target.** Describe the dyadic blocks, equal-weight child sums and reversible sorting by conditional mean, retaining leading rank bits while keeping retired bits in the supplied battery.
 
 **Prerequisites and story role.** [M10](#m10-diagonal-operators-under-uniform-labels), [M11](#m11-conditional-means-and-reversible-labels), [M17](#m17-noiseless-spectral-rearrangement).
 
-**Conceptual connection.** Relate the retained code to a uniform table of conditional-means; the inherited noiseless sorter replaces one global rank operation by small local merges.
+**Conceptual connection.** Relate the retained code to a uniform table of conditional means. The inherited noiseless sorter replaces one global rank operation by small local merges.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md) and [Watrous, §6.3](https://jhwatrous.github.io/UQIC.pdf#page=183).
 
 ### M19 Quantization error over many levels
 
@@ -243,7 +243,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** A small enough sum of levelwise mean-square losses preserves a constant fraction of the order-one normalized signal. Width grows only logarithmically in tree height.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md).
 
 ### M20 Walsh coefficients and noise stability
 
@@ -255,7 +255,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** The product depolarizing map is diagonal in this basis. Parseval connects repeated noise to one weighted coefficient sum rather than to a worst-case bit count.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 4, unital channels and the Weyl/Pauli basis](https://cs.uwaterloo.ca/~watrous/TQI/TQI.4.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md) and [Watrous, §14.1](https://jhwatrous.github.io/UQIC.pdf#page=407).
 
 ### M21 Uniform influence of ordered subgaussian tables
 
@@ -265,9 +265,9 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Prerequisites and story role.** [M19](#m19-quantization-error-over-many-levels), [M20](#m20-walsh-coefficients-and-noise-stability).
 
-**Conceptual connection.** Recognize the crucial distinction between an arbitrary q-bit function and a rank-ordered subgaussian one; a width-independent influence bound eliminates a spurious logarithmic penalty.
+**Conceptual connection.** Recognize the crucial distinction between an arbitrary q-bit function and a rank-ordered subgaussian one. A width-independent influence bound eliminates a spurious logarithmic penalty.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md).
 
 ### M22 Routing compressed labels on a lattice
 
@@ -277,33 +277,33 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Prerequisites and story role.** [M04](#m04-geometry-and-disjoint-gate-layers), [M18](#m18-a-tree-of-conditional-mean-rank-codes).
 
-**Conceptual connection.** Product noise commutes with equal-strength site permutations; long transport of useful bits is exactly the noise interval controlled by the influence bound.
+**Conceptual connection.** Product noise commutes with equal-strength site permutations. Long transport of useful bits is exactly the noise interval controlled by the influence bound.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 2, states and channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md).
 
 ### M23 Synthesis on gathered wires
 
 **Central question.** What happens during the rank permutations themselves?
 
-**Understanding target.** Distinguish an abstract reversible rank permutation from its compiled local one-/two-qubit gates; understand why a polynomial in tree height is a permissible depth expense for fixed dimension and code parameters.
+**Understanding target.** Distinguish an abstract reversible rank permutation from its compiled local one-/two-qubit gates. Understand why a polynomial in tree height is a permissible depth expense for fixed dimension and code parameters.
 
 **Prerequisites and story role.** [M04](#m04-geometry-and-disjoint-gate-layers), [M18](#m18-a-tree-of-conditional-mean-rank-codes), [M22](#m22-routing-compressed-labels-on-a-lattice).
 
 **Conceptual connection.** Use a hybrid perturbation estimate during the small gathered computation. Counting only the ideal high-level permutation would underestimate both elapsed time and accumulated noise.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md) and [Watrous, §6.3](https://jhwatrous.github.io/UQIC.pdf#page=183).
 
 ### M24 Combining routing and computation errors
 
 **Central question.** How do errors from all the tree branches and levels stay bounded?
 
-**Understanding target.** Follow the weighted centered child sums, normalized partial trace over obsolete labels, and separate perturbations for routing and synthesis; sum contributions across the dyadic levels.
+**Understanding target.** Follow the weighted centered child sums, normalized partial trace over obsolete labels, and separate perturbations for routing and synthesis. Sum contributions across the dyadic levels.
 
 **Prerequisites and story role.** [M09](#m09-adjoint-order-and-observable-evolution), [M11](#m11-conditional-means-and-reversible-labels), [M19](#m19-quantization-error-over-many-levels), [M21](#m21-uniform-influence-of-ordered-subgaussian-tables)–[M23](#m23-synthesis-on-gathered-wires).
 
 **Conceptual connection.** Causal routing costs grow geometrically while rank-computation costs grow polynomially in height. The resulting error is small at a sufficiently small constant fraction of the inverse noise length.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 1, mathematical preliminaries](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md) and [Watrous, §9.4](https://jhwatrous.github.io/UQIC.pdf#page=281).
 
 ### M25 Reverse the sorter to spread one purity defect
 
@@ -313,9 +313,9 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Prerequisites and story role.** [M02](#m02-the-localized-purity-resource), [M09](#m09-adjoint-order-and-observable-evolution), [M18](#m18-a-tree-of-conditional-mean-rank-codes), [M24](#m24-combining-routing-and-computation-errors).
 
-**Conceptual connection.** The physical circuit does not compress a supply of many pure spins; it spreads the original seed's deviation to create many local polarization coefficients.
+**Conceptual connection.** The physical circuit spreads the original seed's deviation to create many local polarization coefficients.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 2, states and channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md).
 
 ### M26 The net work of the attaining circuit
 
@@ -325,55 +325,54 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Prerequisites and story role.** [M13](#m13-exact-cumulative-work-identity)–[M15](#m15-three-competing-work-ceilings), [M24](#m24-combining-routing-and-computation-errors), [M25](#m25-reverse-the-sorter-to-spread-one-purity-defect).
 
-**Conceptual connection.** Endpoint polarization alone is insufficient: after the correction is charged, a small enough constant noise length still yields square-root active-volume net work.
+**Conceptual connection.** When the product of noise strength and active side length is sufficiently small, the final polarization exceeds the worst possible correction by an amount of order the square root of active volume.
 
-**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md); [converse](../science/converse.md); [Watrous, Chapter 2, states and channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
+**Canonical sources.** [constructive proof](../science/robust-rank-sorter.md), [converse](../science/converse.md).
 
 ### M27 One matching spatiotemporal law
 
 **Central question.** How do the upper and lower constructions meet?
 
-**Understanding target.** Choose a dyadic side within constant factors of the available geometric, depth and noise lengths; translate the active volume to the claimed asymptotic work order and state the joint regime.
+**Understanding target.** Choose a dyadic side within constant factors of the available geometric, depth and noise lengths. Translate the active volume to the claimed asymptotic work order and state the joint regime.
 
 **Prerequisites and story role.** [M15](#m15-three-competing-work-ceilings), [M16](#m16-clifford-rigidity), [M22](#m22-routing-compressed-labels-on-a-lattice)–[M26](#m26-the-net-work-of-the-attaining-circuit).
 
-**Conceptual connection.** Understand that fixed dimension changes the exponent, not the existence of a noise cap; the result is a matching order law, not a universal numerical prefactor.
+**Conceptual connection.** Explain why this order law leaves the prefactor open. Replacing the mixed background and the replacement state by a common positive-inverse-temperature Gibbs state gives a volume-independent free-energy ceiling.
 
-**Canonical sources.** [model](../science/model.md); [converse](../science/converse.md); [constructive proof](../science/robust-rank-sorter.md); [Watrous, Chapter 4, unital channels and the Weyl/Pauli basis](https://cs.uwaterloo.ca/~watrous/TQI/TQI.4.pdf).
+**Canonical sources.** [model](../science/model.md), [converse](../science/converse.md), [constructive proof](../science/robust-rank-sorter.md).
 
-### M28 Infinite-temperature meaning and finite-temperature contrast
+### M28 Gathering a global parity
 
-**Central question.** What physical conclusions follow from this model, and what does not follow?
+**Central question.** Why can a chain with the same spectrum as a local seed lose a finite share of its available work before the inverse sorter begins?
 
-**Understanding target.** Differentiate the maximally mixed background from a fixed positive-inverse-temperature Gibbs background. Understand the contrasting free-energy bound under Gibbs-preserving noise and why no controller energetics or explicit work-storage mechanism is proved.
+**Understanding target.** Trace the marks in the sixteen-spin gather. Sum 24 intermediate weights and include the last singleton to get 25 noise factors. For $`n=2^m`$ the corresponding exponent is $`n(m-1)/2+1`$. Derive the limit $`e^{-c/2}`$ at $`p=c/(nm)`$.
 
-**Prerequisites and story role.** [M03](#m03-gate-work-versus-bath-heat), [M05](#m05-independent-depolarizing-channels), [M27](#m27-one-matching-spatiotemporal-law).
+**Prerequisites and story role.** [M08](#m08-the-noise-multiplier), [M13](#m13-exact-cumulative-work-identity) and [M25](#m25-reverse-the-sorter-to-spread-one-purity-defect) connect noise exposure to usable work.
 
-**Conceptual connection.** The unbounded-in-size/noise-limit scaling refers to the stated mean gate-energy accounting at infinite temperature; it is not an unqualified claim of extracting work from a thermal bath.
+**Conceptual connection.** The surviving site supplies a weak seed. The sharper rank approximation loses a vanishing fraction of its work in this regime. The finite calculation tests the gathering cost, leaving arbitrary branching to the converse.
 
-**Canonical sources.** [model](../science/model.md); [converse](../science/converse.md); [Watrous, Chapter 5, quantum relative entropy](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf).
+**Canonical sources.** [Gathering and sorting](../science/parity-work.md#attaining-the-limit), [worked example](WATROUS_BRIDGE.md#6-hide-the-same-spectrum-in-a-parity) and [four-spin gate-work check](../verification/README.md#a-global-parity-on-a-line).
 
-### M29 Attribution and reproducibility
+### M29 Following weight through coherent branching
 
-**Central question.** Which scientific ingredients were established before, and which checks test this work?
+**Central question.** How can a circuit that never produces a singleton still incur the leading transport cost?
 
-**Understanding target.** Distinguish the inherited noiseless rank sorter, the new interleaved-noise geometric work law and its noise-stability mechanism. Identify exactly what finite simulations verify and what requires the analytical proofs.
+**Understanding target.** Condition on boundary Pauli errors and pull the independent interior errors back inside their strips. Couple incoming and outgoing squared Pauli coefficients within each gate sector. Follow spaced marks through the occupied gates and use backward cones to bound how early they can merge.
 
-**Prerequisites and story role.** [M17](#m17-noiseless-spectral-rearrangement)–[M28](#m28-infinite-temperature-meaning-and-finite-temperature-contrast).
+**Prerequisites and story role.** [M05](#m05-independent-depolarizing-channels)–[M08](#m08-the-noise-multiplier), [M14](#m14-the-causal-volume-bound) and [M28](#m28-gathering-a-global-parity) extend the geometric idea to a superposition of strings.
 
-**Conceptual connection.** Reject both an attribution of the entire sorter to the new theorem and a claim that numerical examples prove an asymptotic converse. Read the related-work model comparisons with their limits.
+**Conceptual connection.** The coupling uses the coefficients after interference. A cap at the initial number of tracked marks still counts every surviving mark. Adding the bounds over disjoint intervals of time recovers the leading cost without giving the controller any error record.
 
-**Canonical sources.** [related work](../references/RELATED_WORK.md); [verification](../verification/README.md).
+**Canonical sources.** [Watrous, Pauli mixture in §10.2](https://jhwatrous.github.io/UQIC.pdf#page=312), [tracking surviving paths](../science/parity-work.md#tracking-squared-pauli-coefficients-in-one-strip) and [strip check](../verification/README.md#a-global-parity-on-a-line).
 
-### M30 The complete scientific story
+### M30 From spectral loss to the sharp work fraction
 
-**Central question.** What resource does a single pure spin actually unlock in the stated noisy lattice?
+**Central question.** Why does the seed law give a work scale while the parity argument recovers an exact limiting fraction?
 
-**Understanding target.** Integrate input purity, local propagation, Pauli contraction, exact energy accounting, the Clifford obstruction, noisy rank compression and the matching asymptotic upper/lower scaling into one coherent explanation.
+**Understanding target.** Compare root-mean-square magnetization with mean absolute magnetization. Explain how the capped weight controls loss of each fixed even moment, why conditional strip moments multiply and how Hölder's inequality approaches the absolute first moment after the large-chain limit.
 
-**Prerequisites and story role.** [M01](#m01-spin-energy-and-polarization)–[M29](#m29-attribution-and-reproducibility).
+**Prerequisites and story role.** [M13](#m13-exact-cumulative-work-identity)–[M15](#m15-three-competing-work-ceilings) and [M25](#m25-reverse-the-sorter-to-spread-one-purity-defect)–[M29](#m29-following-weight-through-coherent-branching) join the two work calculations.
 
-**Conceptual connection.** State the target law and the assumptions sustaining it, compare geometry/time/noise regimes and explain the scope boundary without claiming a complete engine or deterministic work yield.
+**Conceptual connection.** The localized seed has a work scale set by accessible volume. For full parity at fixed $`c\gt0`$, the heat correction at depth $`\lfloor n\sqrt m\rfloor`$ is negligible compared with noiseless ergotropy. Gathering followed by inverse sorting attains the upper limit $`e^{-c/2}`$ for general local unitaries. Finite-size optimality remains a separate question.
 
-**Canonical sources.** [model](../science/model.md); [converse](../science/converse.md); [constructive proof](../science/robust-rank-sorter.md); [related work](../references/RELATED_WORK.md); [verification](../verification/README.md).
-
+**Canonical sources.** [Seed model](../science/model.md), [rank sorter](../science/robust-rank-sorter.md), [parity theorem](../science/parity-work.md) and [related work](../references/RELATED_WORK.md).

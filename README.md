@@ -20,9 +20,15 @@ Here $`\Delta>0`$ is the energy gap and the order holds as $`\min\{L_{\mathrm{bo
 
 The converse applies to arbitrary allowed unitaries. A constructive circuit attains the scale using only the supplied spins, without measurements, resets or additional workspace. It reverses a local reversible rank-compression circuit. The new ingredient is a bound on the sensitivity of monotone compressed rank codes to noise, independent of their bit width. This makes a ballistic-depth construction possible even with depolarization after every native layer.
 
-In contrast, **Clifford-only control cannot extract positive net gate work**, even with unrestricted depth. A single Pauli deviation remains a single attenuated Pauli under Clifford control. The unrestricted circuit can distribute its overlap over many local energy observables.
+**For this localized input, Clifford-only control cannot extract positive net gate work**, even with unrestricted depth. A single Pauli deviation remains a single attenuated Pauli under Clifford control. The unrestricted circuit can distribute its overlap over many local energy observables.
 
-The noiseless reversible rank sorter is inherited from [Non-Clifford-Work-Extraction](https://github.com/GoGoKo699/Non-Clifford-Work-Extraction/blob/5e412cb4caf7b2e7934de8221f4a52aa0f418330/science/hierarchical-sorter.md); the present contribution is the matching locality/time/noise frontier and noise-robust construction under continuously interleaved noise.
+## What if the same purity is hidden in a parity?
+
+One pure spin and the state $`2^{-n}(I+Z^{\otimes n})`$ have the same spectrum. In the parity state every proper subset is maximally mixed. How much work survives the time spent making that bias visible?
+
+On an open line of $`n=2^m`$ spins, fix $`c\gt0`$, replace each spin independently with probability $`c/(nm)`$ after every layer, and allow $`\lfloor n\sqrt m\rfloor`$ layers. The [optimal fraction of noiseless ergotropy](science/parity-work.md) converges to **$`e^{-c/2}`$**. A linear-depth circuit attains it.
+
+[Non-Clifford Work Extraction](https://github.com/GoGoKo699/Non-Clifford-Work-Extraction) supplies the parity benchmark, exact gathering cost and reversible rank construction. Here the noisy circuit analysis and a bound on every fixed even moment show why coherent branching cannot improve the limiting fraction. The native T gate budget in the companion problem is separate.
 
 ## Read the science
 
@@ -31,6 +37,7 @@ The noiseless reversible rank sorter is inherited from [Non-Clifford-Work-Extrac
 | What input, controls and work are counted? | [Model and theorem](science/model.md) |
 | Why is a growing causal region insufficient without a surviving purity signal? | [All-unitary converse and Clifford limit](science/converse.md) |
 | How does a circuit attain the scale under noise? | [Robust rank sorter](science/robust-rank-sorter.md) |
+| Can branching avoid the cost of gathering a parity? | [Sharp work limit on the line](science/parity-work.md) |
 | How does this relate to earlier work? | [Related work](references/RELATED_WORK.md) |
 
 ## Learn the project
@@ -42,6 +49,7 @@ Start with the [learning guide](learning/README.md), then follow the [30 milesto
 ```bash
 python -m pip install numpy
 python verification/check_noise_limited_work.py
+python verification/check_parity_work.py
 ```
 
 See the [verification guide](verification/README.md) for the checks and their limits.

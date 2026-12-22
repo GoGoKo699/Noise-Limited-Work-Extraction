@@ -7,6 +7,7 @@
 - [Model](science/model.md): definitions, exact theorem quantifiers, fixed spatial dimension and interleaved noise, work/heat separation.
 - [Converse](science/converse.md): all-unitary upper bound, Pauli/Clifford obstruction.
 - [Construction](science/robust-rank-sorter.md): conditional mean ranks, noise-stable monotone codes, geometric routing, elementary implementation and matching lower bound.
+- [Global parity on a noisy line](science/parity-work.md) proves the exact limiting work fraction for the parity input via a bound on all fixed even moments.
 - [Related work](references/RELATED_WORK.md): inherited rank sorter and matched-model comparisons.
 - [Learning guide](learning/README.md): verified educational anchor and bridge to the project.
 - [Thirty milestones](learning/MILESTONES.md): dependency-ordered study map.
