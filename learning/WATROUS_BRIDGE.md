@@ -82,7 +82,7 @@ at $`L_0=1`$ and the parity input starts at $`L_0=0`$.
 On one spin, replacement maps traceless operators to zero, so
 $`\mathcal D_p(X)=rX`$, $`\mathcal D_p(Y)=rY`$,
 $`\mathcal D_p(Z)=rZ`$, and $`\mathcal D_p(I)=I`$. Independent
-depolarization acts on a product Pauli $`P`$ of weight $`w(P)`$ as
+depolarization acts on a product Pauli $`P\,`$ of weight $`w(P)`$ as
 
 ```math
 \mathcal D_p^{\otimes N}(P)=r^{w(P)}P.
